@@ -1,4 +1,4 @@
-**Heyy there! I am Arnav :)**
+**Hey there! I am Arnav :)**
 
 
 🎓 Currently studying Computer Engineering at SPIT, Mumbai.  
@@ -27,6 +27,4 @@
 - GitHub: [arnav-shinde](https://github.com/arnav-shinde)  
 - Email: shindearnav7@gmail.com 
 
-### 🔗 Connect with me
-- GitHub: [arnav-shinde](https://github.com/arnav-shinde)  
-- Email: your.email@example.com  
+
