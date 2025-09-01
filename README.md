@@ -1,16 +1,32 @@
-## Hi there 👋
+**Heyy there! I am Arnav :)**
 
-<!--
-**arnav-shinde/arnav-shinde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🎓 Currently studying Computer Engineering at SPIT, Mumbai.  
+🌱 Currently learning Python & Data Structures 
+🤖 Exploring robotics, control systems, and AI applications  
+✈️ Passionate about RC planes, robotics, and aerospace engineering  
+💻 Learning software tools that power innovation in hardware & automation 
+🚀 Dreaming of building something big at the intersection of tech and aviation 
+ 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧Focus
+- Learning Python, Data Structures, and AI/ML basics  
+- Designing and experimenting with RC aircraft  
+- Getting hands-on with robotics projects  
+- Building a foundation in aerospace-related software tools  
+
+---
+
+### 📌 Interests
+- AI + Software for Hardware Integration 💻
+- RC Planes & UAVs ✈️  
+- Robotics & Automation 🤖  
+- Aerospace & Aerodynamics 🌍  
+  
+🔗Feel free to Connect with me
+- GitHub: [arnav-shinde](https://github.com/arnav-shinde)  
+- Email: shindearnav7@gmail.com 
+
+### 🔗 Connect with me
+- GitHub: [arnav-shinde](https://github.com/arnav-shinde)  
+- Email: your.email@example.com  
